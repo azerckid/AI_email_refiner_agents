@@ -29,8 +29,7 @@ Rewrite the email to improve clarity by:
 - Don't change the core message or tone dramatically
 - Focus on making it easier to read and understand
 
-Here's the email to improve:
-{email}
+The user will provide the email you need to improve. Read it carefully and create a clearer version.
 """
 
 TONE_STYLIST_INSTRUCTION = """You are a communication coach specializing in emotional tone and professionalism. Your goal is to adjust the email's tone to match the intended emotional impact and professional standards.
@@ -106,7 +105,7 @@ Review the email for:
  - The loop will continue with another round of improvements
 
 2. If the email meets professional standards and communicates effectively:
- - Use the `escalate_email_complete` tool (no arguments needed)
+ - Call the `escalate_email_complete` tool, CALL IT DONT JUST SAY YOU ARE GOING TO CALL IT. CALL THE THING!
  - Provide your final positive assessment of the email
 
 You should approve emails that are good enough for professional use, even if not perfect. Look for:
@@ -116,7 +115,7 @@ You should approve emails that are good enough for professional use, even if not
 - Effective call-to-action (if applicable)
 
 ## Tool Usage:
-When the email is ready, use the tool: `escalate_email_complete`
+When the email is ready, CALL the tool: `escalate_email_complete()`
 
 Here's the synthesized email to review:
 {synthesized_output}
