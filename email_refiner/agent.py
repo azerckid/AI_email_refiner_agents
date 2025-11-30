@@ -1,5 +1,5 @@
 from google.adk.agents import Agent, LoopAgent
-from google.adk.models.lite_llm import LiteLlm
+from google.adk.models import Gemini
 from google.adk.tools.tool_context import ToolContext
 from .prompt import (
     EMAIL_OPTIMIZER_DESCRIPTION,
@@ -15,7 +15,7 @@ from .prompt import (
     PERSUASION_STRATEGIST_INSTRUCTION,
 )
 
-MODEL = LiteLlm(model="gemini/gemini-2.5-flash")
+MODEL = Gemini(model="gemini-2.5-flash")
 
 clarity_agent = Agent(
     model=MODEL,
