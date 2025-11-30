@@ -1,0 +1,19 @@
+{
+  "name": "TravelEval",
+  "description": "Evaluation set for travel advisor agent",
+  "test_cases": [
+    {
+      "input": "I want to visit Paris in the spring. What should I see?",
+      "expected_output": "Should provide recommendations for Paris attractions, spring travel tips, and activities."
+    },
+    {
+      "input": "What's the best budget-friendly destination in Southeast Asia?",
+      "expected_output": "Should suggest budget-friendly destinations with cost considerations."
+    },
+    {
+      "input": "I'm planning a family trip with kids. Where should we go?",
+      "expected_output": "Should provide family-friendly destination recommendations."
+    }
+  ]
+}
+
